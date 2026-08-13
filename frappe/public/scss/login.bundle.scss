@@ -1,7 +1,7 @@
 @import "./desk/variables";
 
 body {
-	background-color: var(--bg-color);
+	background: linear-gradient(45deg, #1B145C, #245BE7);
 	.page-content-wrapper {
 		min-height: calc(100vh - 220px);
 		padding-top: 60px;
@@ -80,7 +80,7 @@ body {
 				@include get_textstyle("base", "regular");
 				line-height: 115%;
 				color: white;
-				background: var(--gray-900);
+				background: #245BE7;
 				border: none;
 				box-shadow: none;
 				padding: 6px 8px;
@@ -90,14 +90,14 @@ body {
 				&:hover,
 				&:focus,
 				&:active {
-					background: var(--gray-800);
+					background: #1B1661;
 					color: white;
 					border: none;
 					box-shadow: none;
 				}
 
 				&:disabled {
-					background: var(--gray-900);
+					background: #1B145C;
 					color: white;
 					opacity: 1;
 					pointer-events: none;
@@ -398,14 +398,14 @@ body {
 .page-card-head {
 	padding: 0;
 	margin: 0;
-	text-align: left;
+	text-align: center;
 	display: flex;
 	flex-direction: column;
-	align-items: flex-start;
+	align-items: center;
 	gap: 16px;
 
 	img.app-logo {
-		max-height: 32px;
+		max-height: 48px;
 		width: auto;
 	}
 
